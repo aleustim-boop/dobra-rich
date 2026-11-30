@@ -1,0 +1,1 @@
+document.addEventListener("click",e=>{const t=e.target.closest(".thumb");if(!t)return;const box=t.closest(".heroimg");box.querySelector(".mainphoto").src=t.dataset.photo;box.querySelectorAll(".thumb").forEach(x=>x.classList.toggle("active",x===t));});
