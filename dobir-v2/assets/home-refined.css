@@ -15,3 +15,6 @@
 @media(min-width:1500px){.card-image{height:235px}}
 @media(max-width:1100px) and (min-width:761px){.card-image{height:clamp(184px,21vw,220px)}}
 @media(max-width:760px){.header-inner{height:60px}main.shell{padding-top:18px}.catalog-heading{padding-bottom:12px;gap:12px}.catalog-tools{padding-bottom:10px;margin-bottom:12px}.card-image{height:auto;aspect-ratio:1.04}.card-image img{padding:3px}.card-copy h2{min-height:0}.card-copy{gap:6px;padding-top:6px}}
+
+/* Contact phone in the catalog and footer. */
+.header-phone,.phone-link{font-variant-numeric:tabular-nums;font-weight:750;white-space:nowrap}.header-phone:hover,.phone-link:hover{text-decoration:underline;text-underline-offset:3px}.footer-inner .phone-link{display:inline-block;font-size:16px}.footer-inner p{line-height:1.8}@media(max-width:760px){.site-header nav{gap:12px}.site-header nav .version{display:none}.header-phone{font-size:14px}}
